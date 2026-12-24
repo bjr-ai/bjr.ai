@@ -1,0 +1,44 @@
+.study { line-height: 1.65; }
+.study h1 { max-width: 780px; font-size: clamp(2rem, 4.4vw, 3.4rem); line-height: 1.1; }
+.study h2 { max-width: 760px; font-size: clamp(1.5rem, 3vw, 2.1rem); line-height: 1.2; }
+.study .hero { border-top: 0; padding-bottom: 56px; }
+.lede, .sectionCopy { max-width: 680px; color: var(--text-dim); }
+.lede { margin-top: 22px; font-size: 1.1rem; line-height: 1.6; }
+.sectionCopy { margin-top: 16px; font-size: 1.02rem; }
+.hero :global(.eyebrow) { margin-top: 28px; margin-bottom: 18px; }
+.textLink { border-bottom: 1px solid var(--hairline); padding-bottom: 2px; }
+.back { font-size: .85rem; }
+.example { max-width: 900px; margin: 30px 0 0; border: 1px solid var(--hairline); border-radius: 10px; overflow: hidden; }
+.example figcaption { padding: 15px 20px; background: var(--ink-2); border-bottom: 1px solid var(--hairline); }
+.timeRow { display: grid; gap: 6px 20px; grid-template-columns: minmax(120px, 180px) minmax(0, 1fr); align-items: center; padding: 16px 20px; }
+.timeRow + .timeRow { border-top: 1px solid var(--hairline); }
+.timeLabel { display: flex; flex-direction: column; gap: 2px; }
+.timeLabel :global(.mono) { font-size: .78rem; color: var(--text-dim); }
+.timeTrack { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); background: var(--ink-2); border-radius: 4px; }
+.timeBlock { height: 12px; background: var(--violet); border-radius: 4px; }
+.timeRow:first-of-type .timeBlock { grid-column: 1 / 4; }
+.timeRow:nth-of-type(2) .timeBlock { grid-column: 3 / 7; }
+.timeRow.output .timeBlock { grid-column: 1 / 7; background: var(--indigo); }
+.timeRow.output .timeLabel strong { color: var(--violet); }
+.proof { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 900px; margin-top: 28px; border: 1px solid var(--hairline); }
+.proofItem { padding: 20px; }
+.proofItem + .proofItem { border-left: 1px solid var(--hairline); }
+.proofValue { display: block; color: var(--violet); font: 600 2.3rem/1.15 var(--font-display); }
+.proofLabel { display: block; margin-top: 4px; font-weight: 600; }
+.proofNote { display: block; margin-top: 5px; color: var(--text-dim); font-size: .88rem; }
+.roadmapHeading { margin: 36px 0 12px; }
+.roadmap { max-width: 680px; margin: 0; padding: 0; list-style: none; border-bottom: 1px solid var(--hairline); }
+.roadmap li { display: grid; grid-template-columns: minmax(0, 175px) minmax(0, 1fr); gap: 4px 20px; padding: 14px 0; border-top: 1px solid var(--hairline); }
+.roadmap li span { color: var(--text-dim); }
+.windowCapture { margin: 28px 0 0; max-width: 700px; }
+.windowCapture img { display: block; width: 100%; height: auto; border: 1px solid var(--hairline); border-radius: 10px; }
+.windowCapture figcaption { margin-top: 10px; color: var(--text-dimmer); font-size: .86rem; }
+.availabilityEmbed { display: block; width: 100%; max-width: 620px; height: 310px; margin-top: 24px; border: 1px solid var(--hairline); border-radius: 10px; background: var(--ink-2); }
+
+@media (max-width: 560px) {
+  .proof { grid-template-columns: 1fr; }
+  .proofItem + .proofItem { border-top: 1px solid var(--hairline); border-left: 0; }
+  .timeRow { grid-template-columns: 1fr; padding-block: 13px; }
+  .timeLabel { flex-direction: row; justify-content: space-between; align-items: baseline; gap: 0 12px; flex-wrap: wrap; }
+  .roadmap li { grid-template-columns: 1fr; }
+}
