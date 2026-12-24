@@ -62,7 +62,7 @@ export default function Home() {
         <section id="work" className="section" style={{ position: "relative" }}>
           <div className="container">
             <div className="mono" style={{ fontSize: "0.85rem", fontStyle: "italic", color: "var(--text-dimmer)", marginBottom: 16 }}>
-              I brought an example.
+              I brought two examples.
             </div>
             <div className="eyebrow" style={{ marginBottom: 18 }}>
               01 / Work
@@ -97,6 +97,23 @@ export default function Home() {
                 unmeasured, on purpose.
               </p>
             </div>
+            <article style={{ marginTop: 52, paddingTop: 44, borderTop: "1px solid var(--hairline)" }}>
+              <div className="eyebrow" style={{ marginBottom: 18 }}>Case study 002 · Personal project</div>
+              <h2 style={{ fontSize: "clamp(1.7rem,3.4vw,2.7rem)", lineHeight: 1.15 }}>Calendar Availability</h2>
+              <p style={{ fontSize: "1.05rem", color: "var(--text-dim)", maxWidth: 640, marginTop: 18, lineHeight: 1.6 }}>
+                I had five calendars and one question. When am I free? I built a small Mac app that
+                combines my busy time in one place and keeps the appointment details private.
+              </p>
+              <div style={{ display: "flex", flexWrap: "wrap", gap: 24, marginTop: 28 }}>
+                <Link href="/work/calendar-availability" className="btn-text">
+                  Read the Calendar Availability case study
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+                  </svg>
+                </Link>
+                <Link href="/work/calendar-availability#demo" className="btn-text">Try the availability demo</Link>
+              </div>
+            </article>
           </div>
         </section>
 
