@@ -15,7 +15,7 @@ export default function Home() {
             style={{ position: "relative", display: "flex", gap: 64, alignItems: "flex-start", flexWrap: "wrap" }}
           >
             <div style={{ flex: "1 1 560px", minWidth: 280, display: "flex", flexDirection: "column", gap: 26 }}>
-              <div className="eyebrow">BJ Richardson — product leader, strategist, builder</div>
+              <div className="eyebrow">BJ Richardson — Product Leader. Strategist. Builder.</div>
               <h1 style={{ fontSize: "clamp(2.2rem,5.6vw,4.6rem)", lineHeight: 1.05, color: "var(--porcelain)" }}>
                 I like problems
                 <br />
@@ -25,8 +25,9 @@ export default function Home() {
               </h1>
               <p style={{ fontSize: "1.1rem", lineHeight: 1.6, color: "var(--text-dim)", maxWidth: 540 }}>
                 Product judgment, systems thinking, and hands-on delivery for work that&apos;s real
-                but not yet defined. Music and storytelling shape how I listen and explain things.
-                AI accelerates the work — I still own the judgment and the accountability.
+                but not yet defined. I&apos;m a curious AI technologist and lifelong creative. Music
+                and storytelling shape how I listen and explain things. AI helps me move faster. The
+                judgment and accountability are mine.
               </p>
               <div style={{ display: "flex", alignItems: "center", gap: 24, flexWrap: "wrap", marginTop: 8 }}>
                 <a href="#contact" className="btn-primary">
@@ -142,7 +143,7 @@ export default function Home() {
                 {
                   n: "03",
                   title: "Product Prototype Sprint",
-                  body: "Turn a fuzzy idea into something real enough to argue about — validated with real users, faster than a slide deck could manage.",
+                  body: "Turn a fuzzy idea into something tangible and testable with real users.",
                   last: true,
                 },
               ].map((row) => (
@@ -233,25 +234,27 @@ export default function Home() {
               03 / Experience
             </div>
             <h2 style={{ fontSize: "clamp(1.7rem,3.4vw,2.7rem)", color: "var(--porcelain)", maxWidth: 720 }}>
-              Twenty years in payments. Most of it where the edges get complicated.
+              More than 20 years in payments. Most of it where the edges get complicated.
             </h2>
             <p style={{ fontSize: "1.05rem", color: "var(--text-dim)", maxWidth: 680, marginTop: 22, lineHeight: 1.65 }}>
-              I&apos;ve led products across payment gateways, tokenization, digital wallets, consumer
-              fintech, rewards, and enterprise commerce — working between merchants, banks,
-              processors, engineers, operators, and business leaders.
+              I&apos;ve led product strategy and delivery across payment gateways, tokenization,
+              processor integrations, digital wallets, card issuing, rewards, and enterprise
+              commerce. That work has put me at the table with merchants, banks, processors,
+              engineers, compliance teams, operations, and business leaders.
             </p>
 
             <div style={{ marginTop: 32, borderLeft: "2px solid var(--indigo)", paddingLeft: 20, maxWidth: 640 }}>
               <div className="mono" style={{ fontSize: "0.85rem", color: "var(--porcelain)" }}>
-                bjr.ai / BJR AI LLC — Founder &amp; Principal Consultant, 2025–present
+                bjr.ai — Independent Consulting &amp; Professional Development, April 2025–present
               </div>
               <p style={{ fontSize: "0.98rem", color: "var(--text-dim)", marginTop: 8, lineHeight: 1.55 }}>
-                Recent work includes a community-bank feasibility study and the redesign and
-                production migration behind{" "}
+                Recent work includes market analysis for a community-bank feasibility study and the
+                recovery and production migration of the{" "}
                 <Link href="/work/bank-resources" style={{ color: "var(--violet)", borderBottom: "1px solid var(--hairline)" }}>
-                  Case Study 001
+                  Bank Resources website
                 </Link>
-                .
+                . I&apos;ve also been exploring how AI can help with everyday workflows and hands-on
+                prototyping.
               </p>
             </div>
 
@@ -278,24 +281,21 @@ export default function Home() {
             </div>
 
             <div style={{ marginTop: 40, borderTop: "1px solid var(--hairline)", paddingTop: 26, display: "flex", flexDirection: "column", gap: 12 }}>
-              <div style={{ display: "flex", gap: 14, alignItems: "baseline" }}>
-                <span className="mono" aria-hidden="true" style={{ color: "var(--violet)", fontSize: "0.85rem", flex: "0 0 14px" }}>
-                  —
-                </span>
-                <p style={{ fontSize: "0.98rem", color: "var(--text-dim)", maxWidth: 620 }}>
-                  Roadmap ownership for an NCR gateway responsible for nearly 20% of U.S. card-present
-                  transaction volume.
-                </p>
-              </div>
-              <div style={{ display: "flex", gap: 14, alignItems: "baseline" }}>
-                <span className="mono" aria-hidden="true" style={{ color: "var(--violet)", fontSize: "0.85rem", flex: "0 0 14px" }}>
-                  —
-                </span>
-                <p style={{ fontSize: "0.98rem", color: "var(--text-dim)", maxWidth: 620 }}>
-                  Supported large retail payment implementations, including work for national
-                  retailers with more than 1,000 locations.
-                </p>
-              </div>
+              {[
+                "I owned roadmap priorities for NCR Connected Payments, a gateway that accounted for nearly 20% of U.S. card-present transaction volume at the time.",
+                "As primary product owner, I drove the creation of NCR's batch tokenization product.",
+                "I was the sole payments subject matter expert on Whole Foods Market's nine-month, on-site POS project and EMV rollout.",
+                "I led a card-not-present payment implementation for a retailer with more than 1,000 stores.",
+              ].map((point) => (
+                <div key={point} style={{ display: "flex", gap: 14, alignItems: "baseline" }}>
+                  <span className="mono" aria-hidden="true" style={{ color: "var(--violet)", fontSize: "0.85rem", flex: "0 0 14px" }}>
+                    —
+                  </span>
+                  <p style={{ fontSize: "0.98rem", color: "var(--text-dim)", maxWidth: 620 }}>
+                    {point}
+                  </p>
+                </div>
+              ))}
             </div>
 
             <div style={{ display: "flex", alignItems: "center", gap: 28, flexWrap: "wrap", marginTop: 36 }}>
@@ -320,8 +320,8 @@ export default function Home() {
             </div>
 
             <p className="mono" style={{ fontSize: "0.78rem", color: "var(--text-dimmer)", marginTop: 28, letterSpacing: "0.02em" }}>
-              Experience includes Lynk Systems / RBS Worldpay, MTXeps / NCR Payments, CorFire / SK
-              C&amp;C, NCR, Bakkt, and now bjr.ai / BJR AI LLC.
+              Experience includes RBS Lynk, RBS WorldPay, MTXEPS, CorFire / SK C&amp;C, NCR, Bakkt,
+              and now bjr.ai.
             </p>
           </div>
         </section>

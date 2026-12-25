@@ -23,27 +23,27 @@ const plexMono = IBM_Plex_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.bjr.ai"),
   title: {
-    default: "BJ Richardson — Product Leader, Strategist, Builder",
+    default: "BJ Richardson — Product Leader in Payments & Fintech",
     template: "%s — bjr.ai",
   },
   description:
-    "I like problems that don't have a clean brief yet. Product judgment, systems thinking, and hands-on delivery for work that's real but not yet defined.",
+    "More than 20 years in payments, fintech, and enterprise commerce. Product strategy, hands-on delivery, practical AI exploration, and independent consulting.",
   alternates: {
     canonical: "/",
   },
   openGraph: {
-    title: "BJ Richardson — Product Leader, Strategist, Builder",
+    title: "BJ Richardson — Product Leader in Payments & Fintech",
     description:
-      "I like problems that don't have a clean brief yet. Product judgment, systems thinking, and hands-on delivery for work that's real but not yet defined.",
+      "More than 20 years in payments, fintech, and enterprise commerce. Product strategy, hands-on delivery, practical AI exploration, and independent consulting.",
     url: "https://www.bjr.ai",
     siteName: "bjr.ai",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "BJ Richardson — Product Leader, Strategist, Builder",
+    title: "BJ Richardson — Product Leader in Payments & Fintech",
     description:
-      "I like problems that don't have a clean brief yet. Product judgment, systems thinking, and hands-on delivery for work that's real but not yet defined.",
+      "More than 20 years in payments, fintech, and enterprise commerce. Product strategy, hands-on delivery, practical AI exploration, and independent consulting.",
   },
 };
 
